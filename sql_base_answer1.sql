@@ -45,4 +45,4 @@ WHERE player_id != 'NULL';
 --問１０
 SELECT name
 FROM goals
-WHERE name LIKE '%ニョ'
+WHERE name LIKE '%ニョ';
