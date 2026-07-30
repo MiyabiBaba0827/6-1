@@ -3,46 +3,46 @@ SELECT *
 FROM players;
 
 --問２
-SELECT group_name
+SELECT *
 FROM countries
 WHERE group_name = "C";
 
 --問３
-SELECT group_name
+SELECT *
 FROM countries
 WHERE group_name != "C";
 
 --問４
-SELECT birth
+SELECT *
 FROM players
-WHERE birth > 1986-06-13;
+WHERE birth > '1986-06-13';
 
 --問５
-SELECT height
+SELECT *
 FROM players
 WHERE height < 169;  
 
 --問６
-SELECT ranking
+SELECT *
 FROM countries
 WHERE ranking BETWEEN 39 AND 56;
 
 --問７
-SELECT position
+SELECT *
 FROM players
-WHERE id IN (GK, DF, NF);
+WHERE position IN ('GK', 'DF', 'NF');
 
 --問８
-SELECT player_id
+SELECT *
 FROM goals
-WHERE player_id = 'NULL';
+WHERE player_id IS NULL;
 
 --問９
 SELECT player_id
 FROM goals
-WHERE player_id != 'NULL';
+WHERE player_id IS NOT NULL;
 
 --問１０
-SELECT name
-FROM goals
+SELECT *
+FROM players
 WHERE name LIKE '%ニョ';
